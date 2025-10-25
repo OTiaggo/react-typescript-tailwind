@@ -1,0 +1,5 @@
+// ==== Iniciando Projeto ==== \\
+npm creat vite@latest
+
+// ==== Iniciando Tailwind ==== \\
+npm install tailwindcss @tailwindcss/vite
